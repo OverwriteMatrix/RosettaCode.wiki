@@ -1,0 +1,25 @@
+From Stack Overflow: https://stackoverflow.com/questions/17693040/adding-external-jar-to-maven-project-in-netbeans
+
+From the NetBeans forum:
+1. Open the Projects tab.
+2. Right-click on Dependencies.
+3. Select Add dependency.
+4. Set groupId to: group.id (can be anything)
+5. Set artifactId to: artifact.id (can be anything)
+6. Set version to: 1.0 (can be anything)
+7. Click Add to continue.
+
+Dependency is added to pom.xml and appears under the Libraries node of Maven project. Continue:
+1. Expand Dependencies.
+2. Right-click on library (e.g., group.id).
+3. Select Manually install artifact.
+4. Set Artifact to install with the Java Archive (.jar) file path.
+5. Click Install locally.
+6. Library is installed locally with dependency attributes (coordinates) entered in steps 4 - 6.
+
+I found those instructions helpful when going through the NetBeans GUI. Basically when right clicking to add a 
+dependency, the group id, version, and name must be populated with anything. Then that "dependency" will be listed 
+in the dependency drop down. Right click on that newly created dependency and right click to install locally and 
+navigate to the appropriate jar file.
+
+I found this helpful when working with lots of different Java libraries during my time at my 1st Co-Op
