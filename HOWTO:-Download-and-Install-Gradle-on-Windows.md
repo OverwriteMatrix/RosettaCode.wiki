@@ -4,7 +4,7 @@
 - Gradle Releases: https://gradle.org/releases/
 
 
-Creating a New Gradle Project w/ Windows Command Prompt
+### Creating a New Gradle Project w/ Windows Command Prompt
 1. Open Command Prompt (cmd)
 2. Navigate to your home directoy
    - cd %USERPROFILE%
