@@ -16,3 +16,5 @@ Not Takes a single Boolean value (true or false) and negates it (flips true to f
 | True  | False |
 | False | True  |
 
+![Not Logic Gate](https://github.com/OverwriteMatrix/RosettaCode/blob/main/Wiki/Images/InverterNotLogicGate.png)
+
