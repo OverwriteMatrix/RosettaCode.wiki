@@ -1,3 +1,10 @@
+# Transistors
+
+A transistor is an electrical component that when powered, allows current to flow through it. When the transistor is not powered it does not. Similar to a water spigot. Transistors allow us to create logical gates by turning power on and off by turning on the transistor(s) or not.
+
+
+
+
 # Boolean Logic & Logic Gates - CCCS#3
 
 Binary: Binary is a base-2 number system that uses only two digits: 0 and 1. It is the fundamental language of computers, where data is represented using sequences of binary digits (bits). Each binary digit corresponds to a power of 2, making it efficient for digital circuits and logical operations.\
@@ -19,18 +26,18 @@ Computers also use binary because Boolean Algebra already existed.
 
 <tr>
 <th>And</th>
-<td>And info</td>
-<td></td>
+<td>And takes in two boolean values. Both input A <i>and</i> input B need to be true for the output to be true otherwise it is false</td>
+<td>And Truth Table</td>
 </tr>
 
 <th>Or</th>
-<td>Or info</td>
-<td></td>
+<td>Or takes in two boolean values. Either input A <i>or</i> input B need to be true for the output to be true otherwise it is false</td>
+<td>Or Truth Table</td>
 </tr>
 
 <tr>
 <th>Not</th>
-<td>Not Takes a single Boolean value (true or false) and negates (inverts) it</td>
+<td>Not Takes a single Boolean value and negates (inverts) it</td>
 <td>
 <table>
 <tr>
@@ -49,6 +56,8 @@ Computers also use binary because Boolean Algebra already existed.
 </td>
 </tr>
 </table>
+
+#### Three Basic Logic Gates: Resistor Logic
 
 ![Not Logic Gate](https://github.com/OverwriteMatrix/RosettaCode/blob/main/Wiki/Images/AndLogicGate.png)
 ![Not Logic Gate](https://github.com/OverwriteMatrix/RosettaCode/blob/main/Wiki/Images/OrLogicGate.png)
