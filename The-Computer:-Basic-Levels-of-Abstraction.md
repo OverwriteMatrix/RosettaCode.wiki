@@ -1,9 +1,10 @@
 # Transistors
 
-A transistor is an electrical component that when powered, allows current to flow through it. When the transistor is not powered it does not. Similar to a water spigot. Transistors allow us to create logical gates by turning power on and off by turning on the transistor(s) or not.
-
-
-
+A transistor is an electrical component that when powered, allows current 
+<img src="https://github.com/OverwriteMatrix/RosettaCode/blob/main/Wiki/Images/Transistor.png" align="Left" width=150 title="Transistor">                 
+to flow through it. When the transistor is not powered it does not. \
+Similar to a water spigot. Transistors allow us to create logical \
+gates by turning power on and off by turning on the transistor(s) or not.
 
 # Boolean Logic & Logic Gates - CCCS#3
 
@@ -59,7 +60,7 @@ Computers also use binary because Boolean Algebra already existed.
 
 #### Three Basic Logic Gates: Resistor Logic
 
-![Not Logic Gate](https://github.com/OverwriteMatrix/RosettaCode/blob/main/Wiki/Images/AndLogicGate.png)
-![Not Logic Gate](https://github.com/OverwriteMatrix/RosettaCode/blob/main/Wiki/Images/OrLogicGate.png)
+![And Logic Gate](https://github.com/OverwriteMatrix/RosettaCode/blob/main/Wiki/Images/AndLogicGate.png)
+![Or Logic Gate](https://github.com/OverwriteMatrix/RosettaCode/blob/main/Wiki/Images/OrLogicGate.png)
 ![Not Logic Gate](https://github.com/OverwriteMatrix/RosettaCode/blob/main/Wiki/Images/InverterNotLogicGate.png)
 
