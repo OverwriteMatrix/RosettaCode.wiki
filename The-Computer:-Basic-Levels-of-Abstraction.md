@@ -1,4 +1,4 @@
-# Notes on Boolean Logic & Logic Gates: Crash Course Computer Science #3
+# Boolean Logic & Logic Gates - CCCS#3
 
 Binary: Binary is a base-2 number system that uses only two digits: 0 and 1. It is the fundamental language of computers, where data is represented using sequences of binary digits (bits). Each binary digit corresponds to a power of 2, making it efficient for digital circuits and logical operations.\
 "On" state or "true" is represented by electricity flowing (1)\
