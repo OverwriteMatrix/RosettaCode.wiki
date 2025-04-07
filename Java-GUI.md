@@ -81,7 +81,7 @@
 
 | Component     | Description                            |
 |----------------|----------------------------------------|
-| `Canvas`       | Drawing surface                        |
+| `Canvas✅`       | Drawing surface                        |
 | `Label`        | Basic text display                     |
 | `TextField`    | AWT text input                         |
 | `Checkbox`     | AWT checkbox                           |
