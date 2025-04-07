@@ -31,17 +31,17 @@
 |------------------|----------------------------------------|
 | `JButton✅`        | Clickable button                       |
 | `JToggleButton✅`  | Button that can stay pressed           |
-| `JCheckBox`      | Checkbox option                        |
-| `JRadioButton`   | Part of a radio button group           |
-| `JComboBox`      | Drop-down list                         |
-| `JTextField`     | Single-line text input                 |
-| `JPasswordField` | Text field that hides characters       |
-| `JTextArea`      | Multi-line text area                   |
-| `JSpinner`       | Numeric selector (up/down arrows)      |
-| `JSlider`        | Slider for selecting numeric value     |
-| `JList`          | List of selectable items               |
-| `JTable`         | Spreadsheet-style data grid            |
-| `JTree`          | Hierarchical tree structure            |
+| `JCheckBox✅`      | Checkbox option                        |
+| `JRadioButton✅`   | Part of a radio button group           |
+| `JComboBox✅`      | Drop-down list                         |
+| `JTextField✅`     | Single-line text input                 |
+| `JPasswordField✅` | Text field that hides characters       |
+| `JTextArea✅`      | Multi-line text area                   |
+| `JSpinner✅`       | Numeric selector (up/down arrows)      |
+| `JSlider✅`        | Slider for selecting numeric value     |
+| `JList✅`          | List of selectable items               |
+| `JTable✅`         | Spreadsheet-style data grid            |
+| `JTree✅`          | Hierarchical tree structure            |
 
 
 ### 📄 Display Components
