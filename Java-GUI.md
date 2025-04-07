@@ -5,7 +5,7 @@
 | Component    | Description                      |
 |--------------|----------------------------------|
 | `JFrame✅`     | A main window with title bar     |
-| `JDialog`    | A pop-up dialog window           |
+| `JDialog✅`    | A pop-up dialog window           |
 | `JWindow`    | A borderless window              |
 | `JApplet`    | Deprecated; used for browser applets |
 
