@@ -6,7 +6,7 @@
 |--------------|----------------------------------|
 | `JFrame✅`     | A main window with title bar     |
 | `JDialog✅`    | A pop-up dialog window           |
-| `JWindow`    | A borderless window              |
+| `JWindow✅`    | A borderless window              |
 | `JApplet`    | Deprecated; used for browser applets |
 
 
