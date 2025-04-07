@@ -30,7 +30,7 @@
 | Component       | Description                            |
 |------------------|----------------------------------------|
 | `JButton✅`        | Clickable button                       |
-| `JToggleButton`  | Button that can stay pressed           |
+| `JToggleButton✅`  | Button that can stay pressed           |
 | `JCheckBox`      | Checkbox option                        |
 | `JRadioButton`   | Part of a radio button group           |
 | `JComboBox`      | Drop-down list                         |
