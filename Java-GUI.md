@@ -4,7 +4,7 @@
 
 | Component    | Description                      |
 |--------------|----------------------------------|
-| `JFrame`     | A main window with title bar     |
+| `JFrame✅`     | A main window with title bar     |
 | `JDialog`    | A pop-up dialog window           |
 | `JWindow`    | A borderless window              |
 | `JApplet`    | Deprecated; used for browser applets |
@@ -14,7 +14,7 @@
 
 | Component        | Description                               |
 |------------------|-------------------------------------------|
-| `JPanel`         | A generic container                       |
+| `JPanel✅`         | A generic container                       |
 | `JScrollPane`    | Adds scrollbars to a component            |
 | `JSplitPane`     | Splits space between two components       |
 | `JTabbedPane`    | Tabbed navigation container               |
@@ -29,7 +29,7 @@
 
 | Component       | Description                            |
 |------------------|----------------------------------------|
-| `JButton`        | Clickable button                       |
+| `JButton✅`        | Clickable button                       |
 | `JToggleButton`  | Button that can stay pressed           |
 | `JCheckBox`      | Checkbox option                        |
 | `JRadioButton`   | Part of a radio button group           |
@@ -48,7 +48,7 @@
 
 | Component     | Description                            |
 |----------------|----------------------------------------|
-| `JLabel`       | Displays text or image                |
+| `JLabel✅`       | Displays text or image                |
 | `JProgressBar` | Visual progress indicator             |
 | `JSeparator`   | Horizontal/vertical dividing line     |
 | `JToolTip`     | Tooltip that appears on hover         |
