@@ -71,7 +71,7 @@
 | Component         | Description                                |
 |-------------------|--------------------------------------------|
 | `JFileChooser`    | File open/save dialog                      |
-| `JColorChooser`   | Color picker dialog                        |
+| `JColorChooser✅`   | Color picker dialog                        |
 | `Timer`           | Used for scheduled tasks (`javax.swing.Timer`) |
 | `InputVerifier`   | Validates input focus transfers            |
 
