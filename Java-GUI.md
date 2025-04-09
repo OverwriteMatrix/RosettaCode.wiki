@@ -13,8 +13,8 @@
 
 | Component        | Description                               |
 |------------------|-------------------------------------------|
-| `JPanel✅`         | A generic container                       |
-| `JScrollPane✅`    | Adds scrollbars to a component            |
+| `JPanel`         | A generic container                       |
+| `JScrollPane`    | Adds scrollbars to a component            |
 | `JSplitPane`     | Splits space between two components       |
 | `JTabbedPane`    | Tabbed navigation container               |
 | `JLayeredPane`   | Overlapping components in layers          |
