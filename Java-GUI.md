@@ -4,9 +4,9 @@
 
 | Component    | Description                      |
 |--------------|----------------------------------|
-| `JFrame✅`     | A main window with title bar     |
-| `JDialog✅`    | A pop-up dialog window           |
-| `JWindow✅`    | A borderless window              |
+| `JFrame`     | A main window with title bar     |
+| `JDialog`    | A pop-up dialog window           |
+| `JWindow`    | A borderless window              |
 
 
 ### 📦 Containers & Layout Components
@@ -28,19 +28,19 @@
 
 | Component       | Description                            |
 |------------------|----------------------------------------|
-| `JButton✅`        | Clickable button                       |
-| `JToggleButton✅`  | Button that can stay pressed           |
-| `JCheckBox✅`      | Checkbox option                        |
-| `JRadioButton✅`   | Part of a radio button group           |
-| `JComboBox✅`      | Drop-down list                         |
-| `JTextField✅`     | Single-line text input                 |
-| `JPasswordField✅` | Text field that hides characters       |
-| `JTextArea✅`      | Multi-line text area                   |
-| `JSpinner✅`       | Numeric selector (up/down arrows)      |
-| `JSlider✅`        | Slider for selecting numeric value     |
-| `JList✅`          | List of selectable items               |
-| `JTable✅`         | Spreadsheet-style data grid            |
-| `JTree✅`          | Hierarchical tree structure            |
+| `JButton`        | Clickable button                       |
+| `JToggleButton`  | Button that can stay pressed           |
+| `JCheckBox`      | Checkbox option                        |
+| `JRadioButton`   | Part of a radio button group           |
+| `JComboBox`      | Drop-down list                         |
+| `JTextField`     | Single-line text input                 |
+| `JPasswordField` | Text field that hides characters       |
+| `JTextArea`      | Multi-line text area                   |
+| `JSpinner`       | Numeric selector (up/down arrows)      |
+| `JSlider`        | Slider for selecting numeric value     |
+| `JList`          | List of selectable items (On `JScrollPane`)               |
+| `JTable`         | Spreadsheet-style data grid            |
+| `JTree`          | Hierarchical tree structure            |
 
 
 ### 📄 Display Components
