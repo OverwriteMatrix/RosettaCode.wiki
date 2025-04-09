@@ -47,7 +47,7 @@
 
 | Component     | Description                            |
 |----------------|----------------------------------------|
-| `JLabel✅`       | Displays text or image                |
+| `JLabel`       | Displays text or image                |
 | `JProgressBar` | Visual progress indicator             |
 | `JSeparator`   | Horizontal/vertical dividing line     |
 | `JToolTip`     | Tooltip that appears on hover         |
