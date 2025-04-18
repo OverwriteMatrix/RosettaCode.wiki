@@ -1,4 +1,4 @@
-# Adding External Jar Files to A Maven Java Project in NetBeans IDE
+## HOWTO: Adding External Jar Files to A Maven Java Project in NetBeans IDE
 
 From Stack Overflow: https://stackoverflow.com/questions/17693040/adding-external-jar-to-maven-project-in-netbeans
 
@@ -27,9 +27,9 @@ navigate to the appropriate jar file.
 I found this helpful when working with lots of different Java libraries during my time at my 1st Co-Op
 
 
-# HOWTO: Download and Install Gradle on Windows
+## HOWTO: Download and Install Gradle on Windows
 
-## Gradle Download And Installation On Windows | Gradle Tutorial For Beginners | Simplilearn
+### Gradle Download And Installation On Windows | Gradle Tutorial For Beginners | Simplilearn
 ### by: Simplilearn on YouTube
 - Video Link: https://www.youtube.com/watch?v=2RUX3JS4FWQ&t=305s
 - Gradle Releases: https://gradle.org/releases/
