@@ -1,4 +1,4 @@
-## HOWTO: Adding External Jar Files to A Maven Java Project in NetBeans IDE
+# HOWTO: Adding External Jar Files to A Maven Java Project in NetBeans IDE
 
 From Stack Overflow: https://stackoverflow.com/questions/17693040/adding-external-jar-to-maven-project-in-netbeans
 
@@ -27,7 +27,7 @@ navigate to the appropriate jar file.
 I found this helpful when working with lots of different Java libraries during my time at my 1st Co-Op
 
 
-## HOWTO: Download and Install Gradle on Windows
+# HOWTO: Download and Install Gradle on Windows
 
 ### Gradle Download And Installation On Windows | Gradle Tutorial For Beginners | Simplilearn
 ### by: Simplilearn on YouTube
@@ -70,7 +70,7 @@ When Should You Use --stacktrace?
 
 ✅ In most cases, gradle init is enough, but if something goes wrong, use gradle init --stacktrace for debugging! 🚀
 
-## HOWTO: Download Files from GitHub
+# HOWTO: Download Files from GitHub
 https://docs.github.com/en/get-started/start-your-journey/downloading-files-from-github
 
 1. Click on the "<> Code" tab of the repository
