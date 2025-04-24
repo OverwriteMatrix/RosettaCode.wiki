@@ -80,3 +80,17 @@ https://docs.github.com/en/get-started/start-your-journey/downloading-files-from
 # HOWTO: Change the Default Visual Studio Project Location
 
 Tools --> Options --> Projects and Solutions --> Location
+
+# HOWTO: Creating a Website with Visual Studio 2022
+Prerequisites: Install 
+1. Open VS 2022
+2. Click Create New Project
+3. Scroll all the way down and click Install more tools and features
+4. Install ASP.NET and web development (Usually top-left one)
+Creating the Website/LocalHost
+1. Open VS 2022
+2. Continue w/o Code
+3. Press Shift + Alt + O
+4. Press create new site in the top-right
+5. Open the new site by clicking on it and then open
+6. Create new files and run it to see code
