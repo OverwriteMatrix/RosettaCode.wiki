@@ -82,6 +82,8 @@ https://docs.github.com/en/get-started/start-your-journey/downloading-files-from
 Tools --> Options --> Projects and Solutions --> Location
 
 # HOWTO: Creating a Website with Visual Studio 2022
+Video: https://www.youtube.com/watch?v=o_lmRHkLvp8
+
 ### Prerequisites: Install ASP.NET and web development
 1. Open VS 2022
 2. Click Create New Project
