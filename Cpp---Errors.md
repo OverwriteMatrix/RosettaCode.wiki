@@ -26,4 +26,4 @@ But it can't write to the file because something else is using it or you don't h
 
 - Tell your antivirus or Windows search to ignore your project folder.
 
-- ### ****Make sure you have permission to write in the folder.
+- Make sure you have permission to write in the folder.
