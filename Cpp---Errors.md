@@ -2,7 +2,7 @@
 
 <b><i> MAKE SURE YOU DON'T ALREADY HAVE AN INSTANCE OF THE PROGRAM RUNNING! </i></b>
 
-aka: Program not updating when changes are being made and saved.
+Symptom: Program not updating when changes are being made and saved.
 
 <u> What the error means: </u>
 
