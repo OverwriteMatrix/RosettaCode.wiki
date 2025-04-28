@@ -2,11 +2,12 @@
 
 <b><i> MAKE SURE YOU DON'T ALREADY HAVE AN INSTANCE OF THE PROGRAM RUNNING! </i></b>
 
-### What the error means:
+What the error means:
+
 When you try to build (compile) your program, the linker needs to create or update a file (usually an .exe file).
 But it can't write to the file because something else is using it or you don't have permission.
 
-### Common reasons:
+Common reasons:
 
 - The program you're building is still running (you forgot to close it).
 
@@ -18,7 +19,7 @@ But it can't write to the file because something else is using it or you don't h
 
 - You don't have permission to write in the folder.
 
-### How to fix it:
+How to fix it:
 
 - Make sure the program you built is closed before building again.
 
