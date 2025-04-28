@@ -1,8 +1,8 @@
 # Linker Tools Error LNK1168
 
-<b><i> MAKE SURE YOU DON'T ALREADY HAVE AN INSTANCE OF THE PROGRAM RUNNING! </i></b>
-
 Symptom: Program not updating when changes are being made and saved.
+
+Quick Fix: <b><i> MAKE SURE YOU DON'T ALREADY HAVE AN INSTANCE OF THE PROGRAM RUNNING! </i></b>
 
 <u> What the error means: </u>
 
