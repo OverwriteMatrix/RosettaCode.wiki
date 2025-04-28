@@ -2,6 +2,8 @@
 
 <b><i> MAKE SURE YOU DON'T ALREADY HAVE AN INSTANCE OF THE PROGRAM RUNNING! </i></b>
 
+aka: Program not updating when changes are being made and saved.
+
 <u> What the error means: </u>
 
 When you try to build (compile) your program, the linker needs to create or update a file (usually an .exe file).
